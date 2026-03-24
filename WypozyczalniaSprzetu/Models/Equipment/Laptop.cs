@@ -1,7 +1,7 @@
 public class Laptop : Sprzet
 {
     public Laptop(string name, string serialNumber, string vendor, 
-        StatusDostepnosci status, int ramSize, int diskSize) : base(name, serialNumber, vendor, status)
+        int ramSize, int diskSize) : base(name, serialNumber, vendor)
     {
         RamSize = ramSize;
         DiskSize = diskSize;

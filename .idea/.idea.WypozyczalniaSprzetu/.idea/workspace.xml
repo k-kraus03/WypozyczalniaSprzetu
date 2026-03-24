@@ -8,16 +8,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="42e378cf-df4b-4953-a555-aeae513bb953" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WypozyczalniaSprzetu.sln" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WypozyczalniaSprzetu/Camera.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WypozyczalniaSprzetu/Laptop.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WypozyczalniaSprzetu/Monitor.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WypozyczalniaSprzetu/PortType.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WypozyczalniaSprzetu/Program.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WypozyczalniaSprzetu/Sprzet.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WypozyczalniaSprzetu/StatusDostepnosci.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WypozyczalniaSprzetu/WypozyczalniaSprzetu.csproj" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/WypozyczalniaSprzetu/Models/Enums/UserType.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/WypozyczalniaSprzetu/Models/Users/Employee.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/WypozyczalniaSprzetu/Models/Users/Person.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/WypozyczalniaSprzetu/Models/Users/Student.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.WypozyczalniaSprzetu/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.WypozyczalniaSprzetu/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WypozyczalniaSprzetu/WypozyczalniaSprzetu.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/WypozyczalniaSprzetu/WypozyczalniaSprzetu.csproj" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,9 +26,14 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3
-}]]></component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/WypozyczalniaSprzetu/Models/Enums/USerType.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/WypozyczalniaSprzetu/Models/Users/Employee.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/WypozyczalniaSprzetu/Models/Users/Student.cs" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
   <component name="ProjectId" id="3B5BGCJQQMTpExo5St2DP3udGTz" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -44,8 +45,9 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "feature/equipment-models",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -84,7 +86,8 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1773768956635</updated>
-      <workItem from="1773768960081" duration="3996000" />
+      <workItem from="1773768960081" duration="6115000" />
+      <workItem from="1774373719683" duration="2063000" />
     </task>
     <servers />
   </component>

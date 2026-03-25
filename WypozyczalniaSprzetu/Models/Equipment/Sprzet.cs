@@ -10,7 +10,7 @@ public abstract class Sprzet
 
     public StatusDostepnosci Status { get; set; }
 
-    protected Sprzet(string name, string serialNumber, string vendor, StatusDostepnosci status)
+    protected Sprzet(string name, string serialNumber, string vendor)
     {
         Name = name;
         SerialNumber = serialNumber;
